@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "dateKey": "2026-11-29",
-  "referenceText": "벧후 1:12-21",
-  "verseCount": 10,
+  "dateKey": "2026-11-30",
+  "referenceText": "벧후 2:15-22",
+  "verseCount": 8,
   "source": "jbch",
-  "fetchedAt": "2026-11-29T11:47:02.066313Z",
-  "sha256": "4ed330466a739cb6cd23b1347950439c30a4cd1202c39f31d15b403d10b0d3b8"
+  "fetchedAt": "2026-11-29T20:23:08.315658Z",
+  "sha256": "5a0581b3ce40f89bc8112dcbce335234bafe05ea3821c74db3fb62620a666ab3"
 }
