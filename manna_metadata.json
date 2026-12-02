@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "dateKey": "2026-12-01",
-  "referenceText": "벧후 3:1-13",
-  "verseCount": 13,
+  "dateKey": "2026-12-02",
+  "referenceText": "요일 1:3-10",
+  "verseCount": 8,
   "source": "jbch",
-  "fetchedAt": "2026-12-01T04:36:51.690163Z",
-  "sha256": "caa6a88d88d2ba2d9f81b8d0aea4205f906165e9e47357561fe17056460f523b"
+  "fetchedAt": "2026-12-02T02:01:43.528224Z",
+  "sha256": "90c6540552b9bf3cf42a451ec9c30a7d976a36598c1da92d1f0bbd5159c2ae9d"
 }
