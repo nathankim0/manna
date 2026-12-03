@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "dateKey": "2026-12-02",
-  "referenceText": "요일 1:3-10",
-  "verseCount": 8,
+  "dateKey": "2026-12-03",
+  "referenceText": "요일 2:24-29",
+  "verseCount": 6,
   "source": "jbch",
-  "fetchedAt": "2026-12-02T02:01:43.528224Z",
-  "sha256": "90c6540552b9bf3cf42a451ec9c30a7d976a36598c1da92d1f0bbd5159c2ae9d"
+  "fetchedAt": "2026-12-03T01:59:41.570219Z",
+  "sha256": "4a2ca9c8ba6437cde84a2c2d800e09289e02b383bdb13716f0fc1b4a616b4178"
 }
