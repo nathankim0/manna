@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "dateKey": "2026-12-07",
-  "referenceText": "요이 1:7-11",
-  "verseCount": 5,
+  "dateKey": "2026-12-08",
+  "referenceText": "요삼 1:5-12",
+  "verseCount": 8,
   "source": "jbch",
-  "fetchedAt": "2026-12-07T13:03:58.437085Z",
-  "sha256": "d8288676328ea232487f6418aec2be724fd4a652add4bf4fd23e7626e03b680b"
+  "fetchedAt": "2026-12-08T03:27:44.193381Z",
+  "sha256": "1f598c67fed8b69e12f8ed0eef671d762f999db7b574be363fc74620e7a7e046"
 }
