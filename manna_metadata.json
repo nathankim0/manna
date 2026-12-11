@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "dateKey": "2026-12-11",
-  "referenceText": "행 2:14, 36-47",
-  "verseCount": 34,
+  "dateKey": "2026-12-12",
+  "referenceText": "행 3:1-10",
+  "verseCount": 10,
   "source": "jbch",
-  "fetchedAt": "2026-12-11T02:50:51.556024Z",
-  "sha256": "944736d1b3977337a2776e75c859321878ba42d77c693c446fda16e7f67fc723"
+  "fetchedAt": "2026-12-11T19:19:18.288806Z",
+  "sha256": "202d289be644df1d45fb66883f6be24046b9d9774c94f4aa692670619abecc70"
 }
