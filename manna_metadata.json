@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "dateKey": "2026-12-19",
-  "referenceText": "행 10:32-38",
-  "verseCount": 7,
+  "dateKey": "2026-12-20",
+  "referenceText": "행 11:19-26",
+  "verseCount": 8,
   "source": "jbch",
-  "fetchedAt": "2026-12-19T11:51:32.231069Z",
-  "sha256": "ac3be43edf098ae78598954bef726938ae9e0cb4a8cd7b7b15de5a1289a8861f"
+  "fetchedAt": "2026-12-19T16:54:41.153070Z",
+  "sha256": "6d08acc2f94f417eb81e32c4760bda4759b4c2cee7c549f2a5073d67a6070478"
 }
