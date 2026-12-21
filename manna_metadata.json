@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "dateKey": "2026-12-21",
-  "referenceText": "행 12:1-9",
-  "verseCount": 9,
+  "dateKey": "2026-12-22",
+  "referenceText": "행 13:42-52",
+  "verseCount": 11,
   "source": "jbch",
-  "fetchedAt": "2026-12-21T10:22:25.171118Z",
-  "sha256": "96d8958a51bf76e8f2a1da5a72342b78015f4dfb121f7c465e8e4bcd6abe122d"
+  "fetchedAt": "2026-12-21T20:59:25.626996Z",
+  "sha256": "207d6eb442c4fc70ded668c40fb7b97deaf7bcf363d4b1a7f26b5e1841e4c15b"
 }
