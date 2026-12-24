@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "dateKey": "2026-12-24",
-  "referenceText": "행 15:6-11",
-  "verseCount": 6,
+  "dateKey": "2026-12-25",
+  "referenceText": "행 16:4-15",
+  "verseCount": 12,
   "source": "jbch",
-  "fetchedAt": "2026-12-24T10:04:40.655605Z",
-  "sha256": "3fbfc119ee1c19750f234318e6e343cd8e5eccd2af551df86ebc72b4698cdd68"
+  "fetchedAt": "2026-12-24T18:37:58.972789Z",
+  "sha256": "accf4b38f2979760f626a4fb231e3027a841a150a77513d2567eddd328e3cafe"
 }
