@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "dateKey": "2026-12-26",
-  "referenceText": "행 17:1-9",
-  "verseCount": 9,
+  "dateKey": "2026-12-27",
+  "referenceText": "행 18:1-11",
+  "verseCount": 11,
   "source": "jbch",
-  "fetchedAt": "2026-12-26T09:42:02.311675Z",
-  "sha256": "eb18370b3ab6ebf5baa277a6b0bb102ef84f51070ed431ee59c704f470dda385"
+  "fetchedAt": "2026-12-26T17:36:38.419855Z",
+  "sha256": "021f4feda86595eb8b396249093f1d630bcb325c8b5671bc49eaadc74982a712"
 }
