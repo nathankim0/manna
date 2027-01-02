@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "dateKey": "2027-01-02",
-  "referenceText": "행 24:1-9",
-  "verseCount": 9,
+  "dateKey": "2027-01-03",
+  "referenceText": "행 25:12-21",
+  "verseCount": 10,
   "source": "jbch",
-  "fetchedAt": "2027-01-02T10:08:56.628325Z",
-  "sha256": "ad8fdeb4fb8d86dd35eed2dc5a94273f3c88f5eed00dc426379b8f3d6558e73d"
+  "fetchedAt": "2027-01-02T18:10:58.525292Z",
+  "sha256": "b8872657fcf2b245c45e37dae736c3d74058fc9f6173cfd9b8dcaf0bdcdd2aa2"
 }
